@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-22T12:55:46.926Z",
+  "commit": "",
+  "count": 1,
+  "items": [
+    {
+      "root": "blog",
+      "dir": "blog/2026-12-22-djelomicna-uplata",
+      "slug": "djelomicna-uplata",
+      "permalink": "/blog/djelomicna-uplata",
+      "title": "Kako evidentirati djelomičnu uplatu u Minku",
+      "summary": "Kupac je uplatio 240 € od ukupno 600 €. Pogledajte kako zabilježiti prvu uplatu, provjeriti koliko kupac još duguje i unijeti ostatak kad stigne.",
+      "postedOn": "2026-12-22",
+      "category": "Vodiči",
+      "imageUrl": "img/djelomicna-uplata.svg",
+      "authorName": "Megabit",
+      "authorImage": "/assets/img/authors/mink.svg",
+      "readTime": "2 min",
+      "pinned": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+name: Build content index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "assets/**"
+      - "blog/**"
+      - "news/**"
+      - "scripts/**"
+      - "package*.json"
+      - ".github/workflows/build-index.yml"
+  workflow_dispatch:
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci --ignore-scripts
+      - run: npm run build:index
+
+      - name: Publish the MinkWeb bundle
+        run: |
+          git add -- runtime/{index.json,version.json,posts.zip}
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -m "Update Mink articles for ${GITHUB_SHA:0:12}"
+          git push origin HEAD:main
+
+      - name: Request a refresh when MinkWeb is configured
+        continue-on-error: true
+        env:
+          URL: ${{ secrets.BLOG_REFRESH_URL }}
+          SECRET: ${{ secrets.BLOG_REFRESH_SECRET }}
+        run: |
+          if [[ -z "$URL" || -z "$SECRET" ]]; then exit 0; fi
+          curl --max-time 20 --fail --silent --show-error \
+            --header "X-Refresh-Secret: $SECRET" --json '{}' "$URL"
