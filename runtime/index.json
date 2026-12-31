@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T11:26:15.056Z",
-  "commit": "ea537f652b03",
-  "count": 2,
+  "generatedAt": "2026-12-31T11:39:46.096Z",
+  "commit": "d47dd5303e0a",
+  "count": 4,
   "items": [
     {
       "root": "blog",
@@ -32,6 +32,36 @@
       "authorName": "Megabit",
       "authorImage": "/assets/img/authors/mink.svg",
       "readTime": "3 min",
+      "pinned": false
+    },
+    {
+      "root": "blog",
+      "dir": "blog/2027-01-01-izrada-ponude",
+      "slug": "izrada-ponude",
+      "permalink": "/blog/izrada-ponude",
+      "title": "Kako izraditi ponudu u Minku i preuzeti je kao PDF",
+      "summary": "Saznajte kako u Minku izraditi ponudu, odrediti rok važenja i plaćanja, dodati proizvode te preuzeti ponudu u PDF formatu.",
+      "postedOn": "2027-01-01",
+      "category": "Vodiči",
+      "imageUrl": "img/izrada-ponude.png",
+      "authorName": "Megabit",
+      "authorImage": "/assets/img/authors/mink.svg",
+      "readTime": "2 min",
+      "pinned": false
+    },
+    {
+      "root": "blog",
+      "dir": "blog/2027-01-01-pocetno-stanje-zaliha",
+      "slug": "pocetno-stanje-zaliha",
+      "permalink": "/blog/pocetno-stanje-zaliha",
+      "title": "Kako unijeti početno stanje zaliha u Minku",
+      "summary": "Saznajte kako u Minku unijeti početno stanje zaliha, postaviti količine i cijene proizvoda te provjeriti nabavnu, veleprodajnu i maloprodajnu vrijednost zaliha.",
+      "postedOn": "2026-12-31",
+      "category": "Vodiči",
+      "imageUrl": "img/pocetno-stanje-zaliha.jpg",
+      "authorName": "Megabit",
+      "authorImage": "/assets/img/authors/mink.svg",
+      "readTime": "2 min",
       "pinned": false
     }
   ]
