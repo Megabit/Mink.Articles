@@ -3,7 +3,7 @@ title: Kako izraditi ponudu u Minku i preuzeti je kao PDF
 description: Saznajte kako u Minku izraditi ponudu, odrediti rok važenja i plaćanja, dodati proizvode te preuzeti ponudu u PDF formatu.
 permalink: /blog/izrada-ponude
 canonical: /blog/izrada-ponude
-image-url: img/izrada-ponude.png
+image-url: img/izrada-ponude.jpg
 image-title: Ponuda za 12 platnenih torbi po 10,00 € s PDV-om iznosi 120,00 €.
 author-name: Megabit
 author-image: /assets/img/authors/mink.svg
